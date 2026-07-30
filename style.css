@@ -1,0 +1,30 @@
+.menu {
+    background-color: rgb(235, 235, 235);
+}
+
+a {
+    color: rgb(9, 9, 9);
+}
+
+h1 {
+    color: rgb(9, 9, 9);
+}
+
+.produtos{
+    display: flex;
+    gap: 20px;
+}
+
+.produto{
+    border-radius: 3px;
+    transition: 0.2s;   
+    
+}
+
+.tenis{
+    width: 250px;
+}
+
+.produto:hover{
+    transform: scale(1.1);  
+}
